@@ -1,0 +1,594 @@
+@font-face {
+  font-family: mona;
+  src: url(./fonts/Mona-Sans-870dff5a10221ba7d01cc47eca10d0b2f911bd4196bb941985490bd8c7363cd9.woff2);
+}
+
+@font-face {
+  font-family: wtf;
+  src: url(./fonts/WFVisualSans-RegularText-46461986901f80620e484e70aa8cbb90ede25a01351d464819a4e47a3f38ea43.woff2);
+}
+
+@font-face {
+  font-family: wtf-semi;
+  src: url(./fonts/WFVisualSans-SemiBold-aa0e55353b6a1b897f76a0fcbf5561fa243ce1b8b9f6aebcb5a186f0536713b1.woff2);
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+*{
+  font-family: mona;
+}
+
+
+html{
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+
+/* #page1 css styling  */
+#page1{
+  height: 100vh;
+  width: 100%;
+}
+
+
+#nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 53px;
+  font-family: wtf-semi;
+}
+
+#lnav{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+#lnav>img{
+  width: 110px;
+  line-height: 0;
+  margin-right: 2vw;
+}
+
+
+#lnav>a{
+  color: black;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .9vw;
+}
+
+
+
+#rnav{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+#rnav>button{
+  background-color: black;
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 35px;
+  font-weight: 600;
+  font-size: .8vw;
+}
+
+#rnav>i{
+font-size: 1.4vw;
+}
+
+
+#profile{
+  height: 60px;
+  width: 60px;
+  overflow: hidden;
+  border-radius: 50%;
+
+}
+
+#profile>img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+
+
+
+
+
+/* hero css styling  */
+
+#hero{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 30px 0px 0px 10px;
+  margin-bottom: 60px;
+}
+
+#lhero{
+  width: 50%;
+  padding-top: 60px;
+}
+
+
+
+#lhero>h1{
+  font-family: wtf-semi;
+  font-weight: 500;
+  font-size: 3.2vw;
+  line-height: 65px;
+}
+
+#lhero>p{
+  margin-top: 30px;
+  width: 500px;
+  font-size: 1vw;
+  font-weight: 400;
+}
+
+
+
+#carasoul{
+  display: flex;
+  margin-top: 50px;
+  gap: 40px;
+}
+
+
+#carasoul>h5:nth-child(1){
+  background-color: #3A3546;
+  color: white;
+
+}
+
+
+
+#carasoul>h5{
+color: black;
+  font-size: .87vw;
+  padding: 15px 25px;
+  font-weight: 500;
+  border-radius: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+#carasoul>h5>i{
+font-size: 1vw;
+}
+
+
+#search{
+  margin-top: 20px;
+  display: flex;
+  background-color: #F8F8FC;
+  align-items: center;
+  justify-content: space-between;
+  width: 75%;
+  padding: 10px 15px;
+  border-radius: 40px;
+}
+
+#search>input{
+  background-color: transparent;
+  border: none;
+  outline: none;
+  width: 80%;
+  font-size: .9vw;
+  font-weight: 400;
+ padding-left: 10px;
+}
+
+#search>span{
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background-color: #EC5E95;
+}
+
+#search>span>i{
+  font-size: 1.2vw;
+  color: white;
+}
+
+
+#carasol1{
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+#carasol1>h6{
+  font-size: .9vw;
+  color: rgba(0, 0, 0, 0.623);
+}
+
+#carasol1>span{
+  border: 1px solid rgba(0, 0, 0, 0.438);
+  padding: 10px 15px;
+  border-radius: 40px;
+  font-size: .7vw;
+}
+
+
+#rhero{
+  width: 40%;
+  height: 530px;
+  overflow: hidden;
+  
+}
+
+
+
+#rhero>video{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 30px;
+}
+
+
+
+
+
+
+/* section3 css styling  */
+
+#section-3{
+  
+  width: 90%;
+  margin: auto;
+  padding: 16px 20px;
+  background-color: #F8F8FC;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  border-radius: 18px;
+}
+
+#section-3>button {
+  padding: 15px 35px;
+  background-color: #FFFFFF;
+  border: none;
+  border-radius: 40px;
+  color: rgba(0, 0, 0, 0.877);
+  font-size: .85vw;
+  font-family: wtf;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  position: relative;
+
+}
+
+#section-3>p{
+  font-size: .9vw;
+  color: rgba(0, 0, 0, 0.877);
+}
+
+
+#section-3>button::after{
+  content: "NEW";
+  position: absolute;
+  background-color:  #EC5E95;
+  border-radius: 35px;
+  padding: 3px 5px;
+  color: white;
+  top: 0;
+  right: -15px;
+  font-size: .6vw;
+  letter-spacing: 2px;
+}
+
+
+
+
+/* section4 css styling  */
+#section-4{
+  width: 90%;
+  margin: auto;
+  display: flex;
+  margin-top: 50px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#section-4>h5:nth-child(1){
+  font-size: .89vw;
+  font-weight: 500;
+  border: 1px solid rgba(0, 0, 0, 0.699);
+  border-radius: 10px;
+  padding: 13px 19px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+}
+
+
+#section-4-carsol{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+#section-4-carsol>h5{
+  font-size: .9vw;
+  
+}
+#section-4-carsol>h5:nth-child(1){
+  background-color: #F5F3F0;
+  border-radius: 35px;
+  padding: 12px 20px;
+}
+
+
+#section-4>h5:nth-child(3){
+  font-size: .79vw;
+  font-weight: 500;
+  border: 1px solid rgba(0, 0, 0, 0.699);
+  border-radius: 35px;
+  padding: 13px 19px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+}
+
+
+
+/* page2 css styling  */
+
+#page2{
+  min-height: 100vh;
+  width: 100vw;
+  position: relative;
+}
+
+
+#cards{
+  width: 90%;
+  margin: auto;
+  /* background-color: red; */
+  padding: 40px 0px;
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+
+
+
+
+.card-container{
+  width: 400px;
+  height: 320px;
+  overflow: hidden;
+  border-radius: 10px;
+  position: relative;
+}
+
+.card-container>img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+
+.anime{
+  width: 100%;
+  height: 100px;
+  position: absolute;
+  bottom: -30%;
+  left: 0;
+  z-index: 999;
+  background: linear-gradient(transparent,black);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  transition: all ease .5s;
+}
+
+.anime>h6{
+  color: white;
+  font-size: 1.1vw;
+  font-weight: 500;
+}
+
+
+.anime span{
+  background-color: white;
+  padding: 5px;
+   height: 50px ;
+  width: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+}
+
+
+.card-container:hover .anime{
+    bottom: 0%;
+}
+
+
+
+
+#card-data{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 15px;
+} 
+
+.left-card-data{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.right-card-data{
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.right-card-data>h6{
+  color: rgba(0, 0, 0, 0.726);
+  font-size: .85vw;
+  font-weight: 500;
+  display: flex;
+  gap: 4px;
+}
+
+
+
+
+
+#load{
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 50px;
+
+
+}
+
+
+#load button{
+  background-color:#F5F3F0;
+  padding: 14px 30px;
+  border-radius: 35px;
+  color: black;
+  border: none;
+  cursor: pointer;
+  font-size: .9vw;
+  font-weight: 600;
+}
+
+
+#load span{
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  background-color: #F5F3F0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+
+
+
+
+/* footer css styling  */
+
+
+#footer{
+  /* background-color: red; */
+  width: 85%;
+  margin: auto;
+  padding: 60px 0px;
+  margin-top: 40px;
+}
+
+
+#footer-up{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+#footer-up>img{
+  width: 140px;
+}
+
+
+
+#footer-up-middle{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  font-size: 1.08vw;
+  font-family: wtf;
+  font-weight: 300;
+  color: rgba(0, 0, 0, 0.877);
+}
+
+
+
+#footer-up-right{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+#footer-up-right>i{
+  font-size: 1.4vw;
+}
+
+
+
+
+#footer-bottom{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 90px;
+}
+
+
+
+#left-footer-bottom,#right-footer-bottom{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+
+#left-footer-bottom>span,#right-footer-bottom>span{
+  color: gray;
+  font-size: .9vw;
+  font-weight: 400;
+}
+
+
